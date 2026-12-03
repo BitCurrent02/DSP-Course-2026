@@ -25,7 +25,7 @@ fprintf('Detected claps: %d\n', length(clapSamples));
 
 plot(t, amplitude)
 hold on
-yline(threshold, '--k')
+yline(threshold, '--g')
 plot(t(clapSamples), amplitude(clapSamples), 'ro')
 hold off
 xlabel('Time (s)')
